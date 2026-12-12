@@ -64,7 +64,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   @keyframes arc {
     0%, 28%          { transform: translateY(0px) rotate(0deg); }
     47%              { transform: translateY(-80px) rotate(1deg); }
-    70%, 100%        { transform: translateY(0px) rotate(0deg); }
+    72%, 100%        { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .run, .arc { animation: none; }
