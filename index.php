@@ -41,17 +41,17 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   .horse path {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
-    animation: draw 1.1s ease forwards;
+    animation: draw 0.8s ease forwards;
   }
   .horse path:nth-child(1) { animation-delay: 0s; }
-  .horse path:nth-child(2) { animation-delay: 0.15s; }
-  .horse path:nth-child(3) { animation-delay: 0.3s; }
-  .horse path:nth-child(4) { animation-delay: 0.45s; }
-  .horse path:nth-child(5) { animation-delay: 0.6s; }
-  .horse path:nth-child(6) { animation-delay: 0.75s; }
-  .horse path:nth-child(7) { animation-delay: 0.9s; }
+  .horse path:nth-child(2) { animation-delay: 0.1s; }
+  .horse path:nth-child(3) { animation-delay: 0.2s; }
+  .horse path:nth-child(4) { animation-delay: 0.3s; }
+  .horse path:nth-child(5) { animation-delay: 0.4s; }
+  .horse path:nth-child(6) { animation-delay: 0.5s; }
+  .horse path:nth-child(7) { animation-delay: 0.6s; }
   @keyframes draw { to { stroke-dashoffset: 0; } }
-  .run { animation: run 5.2s linear 2.2s infinite backwards; }
+  .run { animation: run 5.2s linear 1.2s infinite backwards; }
   @keyframes run {
     from { transform: translateX(-780px); }
     to   { transform: translateX(800px); }
@@ -59,7 +59,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   .arc {
     transform-box: fill-box;
     transform-origin: center;
-    animation: arc 5.2s ease-in-out 2.2s infinite backwards;
+    animation: arc 5.2s ease-in-out 1.2s infinite backwards;
   }
   @keyframes arc {
     0%, 35.5%        { transform: translateY(0px) rotate(0deg); }
