@@ -31,7 +31,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     box-shadow: 0 20px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.04);
     max-width: min(95vw, 860px);
   }
-  .domain { font-size: clamp(18px, 3.6vw, 22px); font-weight: 700; letter-spacing: .5px; margin: 0;
+  .domain { font-size: clamp(19px, 3.9vw, 24px); font-weight: 700; letter-spacing: .5px; margin: 0;
     background: linear-gradient(90deg, #9cc8ff, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent;
     word-break: break-all; }
 
@@ -76,7 +76,6 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   <main class="card">
     <div class="stage">
       <svg class="arena" viewBox="0 0 720 240" fill="none" role="img" aria-label="Animated outline of a horse running up and jumping over the domain name like a show jumper">
-        <path d="M 284 232 H 436" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
         <g class="run">
           <g class="arc">
             <g class="horse" stroke="#4da3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
