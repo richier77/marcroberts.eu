@@ -23,16 +23,13 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     display: flex; align-items: center; justify-content: center;
     background-image:
       radial-gradient(600px 300px at 20% 10%, rgba(77,163,255,.12), transparent 60%),
-      radial-gradient(700px 380px at 85% 90%, rgba(77,163,255,.08), transparent 60%),
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: auto, auto, 44px 44px, 44px 44px;
+      radial-gradient(700px 380px at 85% 90%, rgba(77,163,255,.08), transparent 60%);
   }
   .card {
     text-align: center; padding: 48px 56px; border: 1px solid var(--line); border-radius: 16px;
     background: rgba(13,20,32,.82); backdrop-filter: blur(6px);
     box-shadow: 0 20px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.04);
-    max-width: min(92vw, 640px);
+    max-width: min(94vw, 780px);
   }
   .domain { font-size: clamp(20px, 4.2vw, 28px); font-weight: 700; letter-spacing: .5px; margin: 0;
     background: linear-gradient(90deg, #9cc8ff, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -40,7 +37,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
 
   .stage { position: relative; margin-top: 6px; }
   .stage .domain { position: absolute; left: 0; right: 0; bottom: 16px; }
-  .arena { display: block; width: min(82vw, 460px); margin: 0 auto; overflow: hidden; }
+  .arena { display: block; width: min(88vw, 690px); margin: 0 auto; overflow: hidden; }
   .horse path {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
