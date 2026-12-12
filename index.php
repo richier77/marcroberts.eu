@@ -62,9 +62,9 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     animation: arc 6.5s ease-in-out 1.2s infinite backwards;
   }
   @keyframes arc {
-    0%, 30%          { transform: translateY(0px) rotate(0deg); }
-    50%              { transform: translateY(-120px) rotate(1deg); }
-    70%, 100%        { transform: translateY(0px) rotate(0deg); }
+    0%, 28%          { transform: translateY(0px) rotate(0deg); }
+    45%              { transform: translateY(-95px) rotate(1deg); }
+    62%, 100%        { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .run, .arc { animation: none; }
