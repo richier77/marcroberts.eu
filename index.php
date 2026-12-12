@@ -41,7 +41,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     background: linear-gradient(90deg, #9cc8ff, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent;
     word-break: break-all; }
 
-  .arena { display: block; width: min(76vw, 360px); margin: 14px auto 0; overflow: hidden; }
+  .arena { display: block; width: min(80vw, 420px); margin: 10px auto 0; overflow: hidden; }
   .horse path {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
@@ -59,10 +59,10 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     animation: hop 3.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) 2.4s infinite backwards;
   }
   @keyframes hop {
-    0%   { transform: translate(-400px, 8px); }
-    42%  { transform: translate(223px, -58px); }
-    78%  { transform: translate(620px, 8px); }
-    100% { transform: translate(620px, 8px); }
+    0%   { transform: translate(-470px, 6px); }
+    42%  { transform: translate(172px, -24px); }
+    78%  { transform: translate(760px, 6px); }
+    100% { transform: translate(760px, 6px); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .jumper, .pulse { animation: none; }
@@ -74,33 +74,32 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   <main class="card">
     <div class="pulse"></div>
     <h1 class="domain" id="domain"><?= $safe ?></h1>
-    <svg class="arena" viewBox="0 0 560 340" fill="none" role="img" aria-label="Animated outline of a horse jumping over a fence like a show jumper">
-      <path d="M 20 290 H 540" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
-      <g stroke="#7e93b4" stroke-width="5" stroke-linecap="round">
-        <path d="M 400 290 V 150 M 500 290 V 150"/>
-      </g>
-      <path d="M 392 168 H 508" stroke="#e6eefb" stroke-width="6" stroke-linecap="round"/>
-      <path d="M 392 190 H 508" stroke="#7e93b4" stroke-width="6" stroke-linecap="round"/>
+    <svg class="arena" viewBox="0 0 720 300" fill="none" role="img" aria-label="Animated outline of a horse jumping over the domain name like a show jumper">
+      <path d="M 320 262 H 540" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
+      <text id="jumpDomain" x="430" y="248" text-anchor="middle" font-size="26" font-weight="700" fill="#7e93b4"><?= $safe ?></text>
       <g class="jumper">
         <g class="horse" stroke="#4da3ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-          <path class="tail" pathLength="1" d="M 178 154 C 162 158, 140 168, 124 184 C 118 189, 112 194, 106 198"/>
-          <path class="body" pathLength="1" d="M 365 100
-                   C 358 90, 348 84, 338 82
-                   C 322 88, 308 100, 296 110
-                   C 284 118, 266 110, 248 108
-                   C 228 106, 210 116, 198 128
-                   C 188 138, 182 148, 178 156
-                   C 190 162, 204 164, 216 162
-                   C 236 160, 262 158, 282 154
-                   C 292 152, 300 148, 306 142
-                   C 314 134, 318 122, 322 112
-                   C 328 108, 336 104, 344 102
-                   C 352 101, 360 101, 365 100 Z"/>
-          <path class="ear" pathLength="1" d="M 336 82 L 342 70 L 348 80"/>
-          <path class="leg1" pathLength="1" d="M 296 152 C 300 164, 298 176, 288 184 C 280 190, 270 191, 262 187"/>
-          <path class="leg2" pathLength="1" d="M 304 150 C 310 160, 312 172, 306 182 C 301 189, 292 193, 283 193"/>
-          <path class="leg3" pathLength="1" d="M 205 158 C 190 172, 172 188, 152 200 C 142 206, 130 212, 118 216"/>
-          <path class="leg4" pathLength="1" d="M 214 160 C 202 178, 188 196, 172 210 C 164 217, 154 222, 144 225"/>
+          <path class="tail" pathLength="1" d="M 184 140 C 166 146, 146 158, 132 174 C 126 180, 120 186, 114 190"/>
+          <path class="tail" pathLength="1" d="M 188 148 C 174 156, 158 168, 146 182 C 141 188, 136 193, 131 197"/>
+          <path class="body" pathLength="1" d="M 402 100
+                   C 396 90, 388 84, 378 82
+                   L 370 80
+                   C 348 88, 322 100, 300 112
+                   C 282 118, 262 96, 244 98
+                   C 224 100, 206 112, 197 124
+                   C 189 134, 185 141, 185 147
+                   C 197 157, 215 159, 229 157
+                   C 249 155, 272 153, 292 151
+                   C 301 149, 307 145, 311 139
+                   C 319 127, 327 115, 337 107
+                   C 347 101, 361 101, 373 103
+                   C 384 104, 396 103, 402 100 Z"/>
+          <path class="ear" pathLength="1" d="M 368 81 L 373 65 L 380 78"/>
+          <path class="tail" pathLength="1" stroke-width="3.5" d="M 364 84 C 342 93, 322 105, 304 115"/>
+          <path class="leg1" pathLength="1" stroke-width="5.5" d="M 300 146 L 297 170 L 272 181 L 263 176"/>
+          <path class="leg2" pathLength="1" stroke-width="5.5" d="M 310 148 L 311 172 L 289 186 L 281 181"/>
+          <path class="leg3" pathLength="1" stroke-width="5.5" d="M 222 154 C 200 168, 178 186, 160 199 L 138 210 L 122 215"/>
+          <path class="leg4" pathLength="1" stroke-width="5.5" d="M 232 156 C 214 172, 197 190, 180 203 L 158 214 L 144 220"/>
         </g>
       </g>
     </svg>
@@ -109,7 +108,11 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     // fallback when the file is served as static .html (no PHP): use the browser's own hostname
     (function () {
       var d = (location.hostname || '').replace(/^www\./i, '');
-      if (d) document.getElementById('domain').textContent = d;
+      if (d) {
+        document.getElementById('domain').textContent = d;
+        var j = document.getElementById('jumpDomain');
+        if (j) j.textContent = d;
+      }
     })();
   </script>
 </body>
