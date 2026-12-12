@@ -31,7 +31,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     box-shadow: 0 20px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.04);
     max-width: min(95vw, 860px);
   }
-  .domain { font-size: clamp(20px, 4.2vw, 28px); font-weight: 700; letter-spacing: .5px; margin: 0;
+  .domain { font-size: clamp(18px, 3.6vw, 22px); font-weight: 700; letter-spacing: .5px; margin: 0;
     background: linear-gradient(90deg, #9cc8ff, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent;
     word-break: break-all; }
 
@@ -62,9 +62,9 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     animation: arc 6.5s ease-in-out 1.2s infinite backwards;
   }
   @keyframes arc {
-    0%, 32%          { transform: translateY(0px) rotate(0deg); }
+    0%, 30%          { transform: translateY(0px) rotate(0deg); }
     50%              { transform: translateY(-120px) rotate(1deg); }
-    68%, 100%        { transform: translateY(0px) rotate(0deg); }
+    70%, 100%        { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .run, .arc { animation: none; }
