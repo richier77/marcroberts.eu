@@ -59,14 +59,12 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   .arc {
     transform-box: fill-box;
     transform-origin: center;
-    animation: arc 6.5s linear 1.2s infinite backwards;
+    animation: arc 6.5s ease-in-out 1.2s infinite backwards;
   }
   @keyframes arc {
-    0%, 34.5%        { transform: translateY(0px) rotate(0deg); }
-    34.6%            { transform: translateY(-90px) rotate(0deg); animation-timing-function: linear; }
-    50%              { transform: translateY(-130px) rotate(1deg); animation-timing-function: linear; }
-    65.4%            { transform: translateY(-90px) rotate(0deg); animation-timing-function: linear; }
-    65.5%, 100%      { transform: translateY(0px) rotate(0deg); }
+    0%, 32%          { transform: translateY(0px) rotate(0deg); }
+    50%              { transform: translateY(-120px) rotate(1deg); }
+    68%, 100%        { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .run, .arc { animation: none; }
@@ -82,7 +80,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
         <g class="run">
           <g class="arc">
             <g class="horse" stroke="#4da3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(269.76 160.14) scale(0.087911)">
+<g transform="translate(287.81 186.51) scale(0.070329)">
 <g>
 	<path pathLength="1" vector-effect="non-scaling-stroke" d="M2606.653,471.825c0.947,9.67,1.04,10.614,1.987,20.284c-28.155,15.56-28.583,17.204-31.238,46.889
 		c-1.451,16.223-14.55,29.155-30.822,29.874c-22.946,1.014-27.366-8.766-31.177,0.688c-5.146,12.766-44.915,18.779-60.146-23.216
