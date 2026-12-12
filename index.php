@@ -63,7 +63,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   }
   @keyframes arc {
     0%, 28%          { transform: translateY(0px) rotate(0deg); }
-    47%              { transform: translateY(-95px) rotate(1deg); }
+    47%              { transform: translateY(-80px) rotate(1deg); }
     70%, 100%        { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -75,12 +75,12 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
 <body>
   <main class="card">
     <div class="stage">
-      <svg class="arena" viewBox="0 0 720 300" fill="none" role="img" aria-label="Animated outline of a horse running up and jumping over the domain name like a show jumper">
-        <path d="M 250 296 H 470" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
+      <svg class="arena" viewBox="0 0 720 240" fill="none" role="img" aria-label="Animated outline of a horse running up and jumping over the domain name like a show jumper">
+        <path d="M 250 232 H 470" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
         <g class="run">
           <g class="arc">
             <g class="horse" stroke="#4da3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(287.81 186.51) scale(0.070329)">
+<g transform="translate(287.81 126.51) scale(0.070329)">
 <g>
 	<path pathLength="1" vector-effect="non-scaling-stroke" d="M2606.653,471.825c0.947,9.67,1.04,10.614,1.987,20.284c-28.155,15.56-28.583,17.204-31.238,46.889
 		c-1.451,16.223-14.55,29.155-30.822,29.874c-22.946,1.014-27.366-8.766-31.177,0.688c-5.146,12.766-44.915,18.779-60.146-23.216
