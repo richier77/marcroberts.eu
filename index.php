@@ -76,7 +76,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   <main class="card">
     <div class="stage">
       <svg class="arena" viewBox="0 0 720 240" fill="none" role="img" aria-label="Animated outline of a horse running up and jumping over the domain name like a show jumper">
-        <path d="M 272 232 H 448" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 284 232 H 436" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
         <g class="run">
           <g class="arc">
             <g class="horse" stroke="#4da3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
