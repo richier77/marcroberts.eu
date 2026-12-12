@@ -62,8 +62,11 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     animation: arc 5.2s ease-in-out 2.2s infinite backwards;
   }
   @keyframes arc {
-    0%, 30%, 70%, 100% { transform: translateY(0px) rotate(0deg); }
-    50%                { transform: translateY(-55px) rotate(2deg); }
+    0%, 35.5%        { transform: translateY(0px) rotate(0deg); }
+    36.3%            { transform: translateY(-60px) rotate(0deg); animation-timing-function: linear; }
+    50%              { transform: translateY(-110px) rotate(2deg); animation-timing-function: linear; }
+    63.7%            { transform: translateY(-60px) rotate(0deg); animation-timing-function: linear; }
+    64.5%, 100%      { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .run, .arc { animation: none; }
