@@ -51,7 +51,7 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   .horse path:nth-child(6) { animation-delay: 0.5s; }
   .horse path:nth-child(7) { animation-delay: 0.6s; }
   @keyframes draw { to { stroke-dashoffset: 0; } }
-  .run { animation: run 5.2s linear 1.2s infinite backwards; }
+  .run { animation: run 6.5s linear 1.2s infinite backwards; }
   @keyframes run {
     from { transform: translateX(-780px); }
     to   { transform: translateX(800px); }
@@ -59,13 +59,13 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
   .arc {
     transform-box: fill-box;
     transform-origin: center;
-    animation: arc 5.2s ease-in-out 1.2s infinite backwards;
+    animation: arc 6.5s linear 1.2s infinite backwards;
   }
   @keyframes arc {
     0%, 35.5%        { transform: translateY(0px) rotate(0deg); }
-    36.3%            { transform: translateY(-60px) rotate(0deg); animation-timing-function: linear; }
-    50%              { transform: translateY(-110px) rotate(2deg); animation-timing-function: linear; }
-    63.7%            { transform: translateY(-60px) rotate(0deg); animation-timing-function: linear; }
+    35.6%            { transform: translateY(-90px) rotate(0deg); animation-timing-function: linear; }
+    50%              { transform: translateY(-130px) rotate(1deg); animation-timing-function: linear; }
+    64.4%            { transform: translateY(-90px) rotate(0deg); animation-timing-function: linear; }
     64.5%, 100%      { transform: translateY(0px) rotate(0deg); }
   }
   @media (prefers-reduced-motion: reduce) {
