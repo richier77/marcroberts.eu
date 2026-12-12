@@ -26,18 +26,18 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
       radial-gradient(700px 380px at 85% 90%, rgba(77,163,255,.08), transparent 60%);
   }
   .card {
-    text-align: center; padding: 48px 56px; border: 1px solid var(--line); border-radius: 16px;
+    text-align: center; padding: 28px 48px; border: 1px solid var(--line); border-radius: 16px;
     background: rgba(13,20,32,.82); backdrop-filter: blur(6px);
     box-shadow: 0 20px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.04);
-    max-width: min(94vw, 780px);
+    max-width: min(95vw, 860px);
   }
   .domain { font-size: clamp(20px, 4.2vw, 28px); font-weight: 700; letter-spacing: .5px; margin: 0;
     background: linear-gradient(90deg, #9cc8ff, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent;
     word-break: break-all; }
 
-  .stage { position: relative; margin-top: 6px; }
-  .stage .domain { position: absolute; left: 0; right: 0; bottom: 16px; }
-  .arena { display: block; width: min(88vw, 690px); margin: 0 auto; overflow: hidden; }
+  .stage { position: relative; margin-top: 4px; }
+  .stage .domain { position: absolute; left: 0; right: 0; bottom: 12px; }
+  .arena { display: block; width: min(92vw, 800px); margin: 0 auto; overflow: hidden; }
   .horse path {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
@@ -62,8 +62,8 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
     animation: arc 5.2s ease-in-out 2.2s infinite backwards;
   }
   @keyframes arc {
-    0%, 100% { transform: translateY(8px) rotate(0deg); }
-    50%      { transform: translateY(-90px) rotate(2deg); }
+    0%, 100% { transform: translateY(6px) rotate(0deg); }
+    50%      { transform: translateY(-70px) rotate(2deg); }
   }
   @media (prefers-reduced-motion: reduce) {
     .horse path, .run, .arc { animation: none; }
@@ -74,12 +74,12 @@ $safe = htmlspecialchars($host, ENT_QUOTES, 'UTF-8');
 <body>
   <main class="card">
     <div class="stage">
-      <svg class="arena" viewBox="0 0 720 360" fill="none" role="img" aria-label="Animated outline of a horse running up and jumping over the domain name like a show jumper">
-        <path d="M 250 344 H 470" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
+      <svg class="arena" viewBox="0 0 720 300" fill="none" role="img" aria-label="Animated outline of a horse running up and jumping over the domain name like a show jumper">
+        <path d="M 250 296 H 470" stroke="#1c2a40" stroke-width="3" stroke-linecap="round"/>
         <g class="run">
           <g class="arc">
             <g class="horse" stroke="#4da3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(218.6 133.4) scale(0.137727)">
+<g transform="translate(239.68 106.18) scale(0.117215)">
 <g>
 	<path pathLength="1" vector-effect="non-scaling-stroke" d="M2606.653,471.825c0.947,9.67,1.04,10.614,1.987,20.284c-28.155,15.56-28.583,17.204-31.238,46.889
 		c-1.451,16.223-14.55,29.155-30.822,29.874c-22.946,1.014-27.366-8.766-31.177,0.688c-5.146,12.766-44.915,18.779-60.146-23.216
